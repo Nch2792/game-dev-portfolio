@@ -9,10 +9,11 @@ const page = document.body.dataset.page;
 navLinks.forEach((link) => {
   const href = link.getAttribute("href");
   if (
-    (page === "home" && href === "index.html") ||
+    (page === "projects" && href === "projects.html") ||
     (page === "magic-mavs" && href === "magic-mavs.html") ||
     (page === "health-care-navigation" && href === "health-care-navigation.html") ||
-    (page === "cubical-chaos" && href === "cubical-chaos.html")
+    (page === "cubical-chaos" && href === "cubical-chaos.html") ||
+    (page === "survival-shooter" && href === "survival-shooter.html")
   ) {
     link.classList.add("is-active");
   }

@@ -45,7 +45,7 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  font-family: "Courier New", Courier, monospace;
   color: var(--text);
   background:
     radial-gradient(circle at top left, rgba(255, 132, 132, 0.18), transparent 30%),
@@ -127,13 +127,17 @@ img {
   object-position: 10% 10%;
 }
 
+.profile-banner {
+  border-radius: 10%;
+}
+
 .brand-text {
   display: grid;
   gap: 0.1rem;
 }
 
 .brand-text strong {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Courier New", Courier, monospace;
   font-size: 1.05rem;
 }
 
@@ -188,19 +192,9 @@ img {
   border: 1px solid var(--surface-border);
   border-radius: var(--radius-xl);
   background: linear-gradient(180deg, rgba(43, 14, 14, 0.9), rgba(29, 9, 9, 0.88));
+  backdrop-filter: blur(12px);
   box-shadow: var(--shadow);
   object-position: 94% 10%;
-}
-
-.hero-copy,
-.hero-panel,
-.project-hero-copy,
-.project-hero-image-magic-mavs {
-  border: 1px solid var(--surface-border);
-  border-radius: var(--radius-xl);
-  background: linear-gradient(180deg, rgba(43, 14, 14, 0.9), rgba(29, 9, 9, 0.88));
-  box-shadow: var(--shadow);
-  object-position: 90% 10%;
 }
 
 .hero-copy,
@@ -222,7 +216,17 @@ img {
   border-radius: var(--radius-xl);
   background: linear-gradient(180deg, rgba(84, 5, 5, 0.9), rgba(37, 2, 2, 0.88));
   box-shadow: var(--shadow);
-  object-position: 50% 10%;
+  object-position: 90% 10%;
+}
+
+.hero-copy,
+.hero-panel,
+.project-hero-copy,
+.project-hero-image-survival-shooter {
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-xl);
+  background: linear-gradient(180deg, rgba(43, 14, 14, 0.9), rgba(29, 9, 9, 0.88));
+  box-shadow: var(--shadow);
 }
 
 .hero-copy,
@@ -248,6 +252,7 @@ img {
   padding: 1.4rem;
   border-radius: var(--radius-lg);
   background: rgba(255, 132, 132, 0.09);
+  font-size: 1.3rem;
 }
 
 .hero-stat-card span,
@@ -276,7 +281,7 @@ h1,
 h2,
 h3 {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Courier New", Courier, monospace;
   line-height: 1.1;
 }
 
@@ -421,6 +426,15 @@ h3 {
   aspect-ratio: 4 / 5;
   width: 100%;
   object-fit: cover;
+  object-position: translateX(15%);
+}
+
+.project-hero-image,
+.project-hero-image-survival-shooter{
+  aspect-ratio: 4 / 5;
+  width: 165%;
+  object-fit: cover;
+  object-position: translateX(15%);
 }
 
 .media-card img,
